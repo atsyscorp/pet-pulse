@@ -1,4 +1,4 @@
-<x-layouts.public title="Solicitar acceso" description="Solicite acceso a PetPulse para su clínica veterinaria. Revisamos cada solicitud y le escribimos el mismo día hábil.">
+<x-layouts.public title="Solicitar acceso" description="Solicite acceso a PetPulse para su clínica veterinaria. Revisamos cada solicitud y le escribimos.">
     <x-public-nav />
 
     @php
@@ -10,7 +10,7 @@
         <div>
             <h1 class="text-balance text-4xl font-extrabold leading-[1.1] tracking-tight text-ink sm:text-5xl">Solicitar acceso</h1>
             <p class="mt-5 max-w-md text-lg leading-relaxed text-muted">
-                Cuéntenos sobre su clínica. Revisamos cada solicitud, le escribimos el mismo día hábil
+                Cuéntenos sobre su clínica. Revisamos cada solicitud, le escribimos
                 y activamos los accesos de su equipo.
             </p>
             <p class="mt-8 max-w-md text-sm text-muted">
@@ -25,7 +25,7 @@
                 </span>
                 <h2 class="mt-5 text-2xl font-bold text-ink">Recibimos su solicitud</h2>
                 <p class="mt-2 text-lg leading-relaxed text-muted">
-                    Le escribiremos a <strong class="text-ink">{{ session('access_requested') }}</strong> el mismo día hábil.
+                    Le escribiremos a <strong class="text-ink">{{ session('access_requested') }}</strong> tras revisar su solicitud.
                 </p>
                 <a href="{{ route('home') }}" class="btn-secondary mt-8">Volver al inicio</a>
             </section>

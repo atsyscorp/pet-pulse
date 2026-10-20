@@ -22,7 +22,7 @@
                 <p class="mt-6 max-w-xl text-lg leading-relaxed text-muted">
                     PetPulse es la plataforma de hospitalización y enfermería para clínicas veterinarias:
                     programe tratamientos, confirme administraciones desde la tableta y descuente el inventario
-                    con precisión de microdosis, todo sincronizado al instante en cada pantalla de la UCI.
+                    con precisión de microdosis, todo sincronizado en menos de un segundo en cada pantalla de la UCI.
                 </p>
                 <div class="mt-8 flex flex-col gap-3 sm:flex-row">
                     <a href="{{ route('access.create') }}" class="btn-primary px-7">Solicitar acceso</a>
@@ -97,7 +97,7 @@
                 <article class="grid gap-8 py-12 lg:grid-cols-12 lg:gap-12">
                     <div class="min-w-0 lg:col-span-5">
                         <h3 class="text-2xl font-bold text-ink">Kárdex de enfermería en tiempo real</h3>
-                        <p class="mt-3 text-lg leading-relaxed text-muted">Tablero por paciente y hora, ordenado por nivel de triage. Cada dosis administrada aparece al instante en las tabletas de cabecera y en la pantalla de la sala, sin recargar.</p>
+                        <p class="mt-3 text-lg leading-relaxed text-muted">Tablero por paciente y hora, ordenado por nivel de triage. Cada dosis administrada aparece en menos de un segundo en las tabletas de cabecera y en la pantalla de la sala, sin recargar.</p>
                     </div>
                     <div class="min-w-0 lg:col-span-7">
                         <div class="panel p-5" role="img" aria-label="Ejemplo de tablero: tres pacientes por seis horas, con dosis administradas, vencidas, por vencer y pendientes.">
@@ -209,7 +209,7 @@
                 <article class="grid gap-8 py-12 lg:grid-cols-12 lg:gap-12">
                     <div class="min-w-0 lg:col-span-5">
                         <h3 class="text-2xl font-bold text-ink">Varias sedes, una plataforma</h3>
-                        <p class="mt-3 text-lg leading-relaxed text-muted">Cada clínica trabaja con sus propios pacientes, inventario y personal, aislados por completo. Crezca de una sala a una red de hospitales sin cambiar de sistema.</p>
+                        <p class="mt-3 text-lg leading-relaxed text-muted">Cada clínica trabaja con sus propios pacientes, inventario y personal, separados de los de las demás clínicas. Cada clínica ve solo su propia información.</p>
                     </div>
                     <div class="min-w-0 lg:col-span-7">
                         <div class="panel grid divide-y divide-line sm:grid-cols-3 sm:divide-x sm:divide-y-0" role="img" aria-label="Ejemplo: tres clínicas, cada una con sus propios pacientes e inventario.">
@@ -281,8 +281,8 @@
             <div class="panel p-8 sm:p-12">
                 <div class="grid items-center gap-8 lg:grid-cols-2">
                     <div>
-                        <h2 class="text-balance text-3xl font-extrabold leading-tight tracking-tight text-ink sm:text-4xl">Véalo funcionando con sus propios casos</h2>
-                        <p class="mt-4 text-lg leading-relaxed text-muted">Agende una demostración de 30 minutos. Le mostramos el kárdex con pacientes reales de su clínica y resolvemos sus preguntas sobre inventario, control especial y puesta en marcha.</p>
+                        <h2 class="text-balance text-3xl font-extrabold leading-tight tracking-tight text-ink sm:text-4xl">Véalo funcionando</h2>
+                        <p class="mt-4 text-lg leading-relaxed text-muted">Agende una demostración. Le mostramos el kárdex con casos de ejemplo y resolvemos sus preguntas sobre inventario, control especial y puesta en marcha.</p>
                     </div>
                     <div class="flex flex-col gap-3">
                         @if ($whatsapp)
@@ -294,7 +294,6 @@
                             Escribir a {{ $contactEmail }}
                         </a>
                         <a href="{{ route('access.create') }}" class="btn-secondary">Solicitar acceso</a>
-                        <p class="text-center text-sm text-muted">Respondemos el mismo día hábil.</p>
                     </div>
                 </div>
             </div>
